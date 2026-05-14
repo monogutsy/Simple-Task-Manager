@@ -1,0 +1,116 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  min-height: 100vh;
+  background: linear-gradient(
+    135deg,
+    #000000 0%,
+    #111111 35%,
+    #2a2a2a 70%,
+    #0d0d0d 100%
+  );
+}
+
+.container {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+}
+
+.task-card {
+  width: 100%;
+  max-width: 550px;
+  background: rgba(15, 15, 15, 0.95);
+  border: 1px solid #2f2f2f;
+  border-radius: 18px;
+  padding: 35px;
+  box-shadow:
+    0 0 20px rgba(255, 255, 255, 0.05),
+    0 0 60px rgba(0, 0, 0, 0.8);
+  backdrop-filter: blur(10px);
+}
+
+.task-card h1 {
+  color: white;
+  text-align: center;
+  margin-bottom: 30px;
+  font-size: 38px;
+  letter-spacing: 1px;
+}
+
+.input-section {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 30px;
+}
+
+.input-section input {
+  flex: 1;
+  padding: 14px;
+  border-radius: 10px;
+  border: 1px solid #3b3b3b;
+  background-color: #1b1b1b;
+  color: white;
+  font-size: 15px;
+  outline: none;
+  transition: 0.3s;
+}
+
+.input-section input:focus {
+  border-color: #ffffff;
+  box-shadow: 0 0 10px rgba(255, 255, 255, 0.15);
+}
+
+.input-section input::placeholder {
+  color: #8d8d8d;
+}
+
+.input-section button {
+  padding: 14px 20px;
+  border: none;
+  border-radius: 10px;
+  background: linear-gradient(to right, #ffffff, #d9d9d9);
+  color: black;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.input-section button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 14px rgba(255, 255, 255, 0.15);
+}
+
+.tasks ul {
+  list-style: none;
+}
+
+.tasks li {
+  background: linear-gradient(to right, #1b1b1b, #242424);
+  color: white;
+  padding: 16px;
+  border-radius: 10px;
+  margin-bottom: 14px;
+  border-left: 4px solid white;
+  font-size: 16px;
+  transition: 0.3s;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.35);
+}
+
+.tasks li:hover {
+  transform: translateX(4px);
+  background: linear-gradient(to right, #242424, #303030);
+}
+
+.empty {
+  text-align: center;
+  color: #9d9d9d;
+  margin-top: 10px;
+}
